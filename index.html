@@ -4,6 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Part-Time Parliament — Paxos Illustrated</title>
+<meta name="description" content="Leslie Lamport’s Paxos paper, “The Part-Time Parliament”, complete and illustrated, with interactive ballots you can run yourself. Illustrations from Distributed Algorithms of Ancient Greece.">
+<meta name="theme-color" content="#2b2118">
+<link rel="canonical" href="https://kikkupico.github.io/paxos-illustrated/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+<link rel="apple-touch-icon" href="images/cover.jpg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paxos Illustrated">
+<meta property="og:title" content="The Part-Time Parliament — Paxos, Illustrated">
+<meta property="og:description" content="Ever wondered why the algorithm is called Paxos? Read Lamport’s original paper about an ancient Greek parliament, illustrated, with ballots you can run yourself.">
+<meta property="og:url" content="https://kikkupico.github.io/paxos-illustrated/">
+<meta property="og:image" content="https://kikkupico.github.io/paxos-illustrated/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Legislators in white robes walk past the round, columned Chamber of Paxos in golden evening light">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Part-Time Parliament — Paxos, Illustrated">
+<meta name="twitter:description" content="Lamport’s Paxos paper, complete and illustrated, with ballots you can run yourself.">
+<meta name="twitter:image" content="https://kikkupico.github.io/paxos-illustrated/images/og.jpg">
 <link rel="stylesheet" href="assets/paxos-illustrated.css">
 <style>
 a{color:var(--aegean-d)}
@@ -356,6 +374,27 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
 .info-btn:hover{transform:translate(-1px,-1px); box-shadow:5px 5px 0 var(--shadow); background:var(--paper-hi)}
 .info-btn:active{transform:translate(2px,2px); box-shadow:2px 2px 0 var(--shadow)}
 
+/* ---------- Credit line & share ---------- */
+.credit{
+  margin:12px auto 0; max-width:620px; font-family:Optima,'Gill Sans',sans-serif;
+  font-size:.88rem; color:#5a4a33; letter-spacing:.02em;
+}
+.credit a{font-weight:700}
+.share-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:20px auto 0}
+.share-row a.gk{
+  text-decoration:none; display:inline-block; color:var(--ink);
+  font-family:Optima,'Gill Sans',sans-serif; font-size:.85rem; letter-spacing:.05em;
+  border:3px solid var(--ink); background:linear-gradient(180deg,#fdf6e4,#ecd9a8);
+  padding:7px 14px; box-shadow:3px 3px 0 var(--shadow); transition:transform .06s ease;
+}
+.share-row a.gk:hover{transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--shadow)}
+.daag-card{
+  margin:26px auto 6px; max-width:620px; padding:16px 20px; text-align:left;
+  border:3px solid var(--ink); background:linear-gradient(180deg,#fdf6e4,#efe2c0);
+  box-shadow:6px 6px 0 var(--shadow); font-size:.96rem; line-height:1.6; font-style:normal;
+}
+.daag-card b{font-family:Optima,'Gill Sans',sans-serif; letter-spacing:.04em}
+
 .about-backdrop{
   position:fixed; inset:0; z-index:1000;
   background:rgba(28,21,18,.62); backdrop-filter:blur(2px);
@@ -410,6 +449,12 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
   distributed computing.</p>
   <p class="pub">Leslie Lamport, “The Part-Time Parliament,” <em>ACM Transactions on Computer
   Systems&nbsp;16</em>, 2 (May 1998), 133–169. The complete paper, illustrated.</p>
+  <p class="credit">Illustrations from <a href="https://kikkupico.github.io/DAAG/" target="_blank" rel="noopener">Distributed Algorithms of Ancient Greece</a>,
+  a series of illustrated books on landmark papers in distributed computing.</p>
+  <div class="share-row">
+    <button type="button" class="gk primary" data-share>Share this paper</button>
+    <a class="gk" href="https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf" target="_blank" rel="noopener">Original PDF</a>
+  </div>
 </header>
 
 <nav class="toc">
@@ -1687,7 +1732,18 @@ people that the protocol was correct if, in their proof, they allowed any priest
   (ACM TOCS 16, 2, May 1998, 133–169) — the paper that gave distributed computing its Greek
   island. Interactive oracles implemented in plain JavaScript, running the <em>actual</em> basic
   Synod protocol.<br>
-  For the original typography and mathematics, always consult the original manuscript.</p>
+  For the original typography and mathematics, always consult the
+  <a href="https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf" target="_blank" rel="noopener">original manuscript</a>.</p>
+  <div class="daag-card">
+    <b>The illustrations come from <a href="https://kikkupico.github.io/DAAG/" target="_blank" rel="noopener">Distributed Algorithms of Ancient Greece</a>.</b>
+    DAAG is a series of illustrated books that explain landmark distributed-computing papers through
+    Lamport’s Greek allegory, and every book can be read either as the allegory or in computing terms.
+    Its own book on this paper is
+    <a href="https://kikkupico.github.io/DAAG/books/the-part-time-parliament/" target="_blank" rel="noopener">The Part-Time Parliament</a>.
+  </div>
+  <div class="share-row">
+    <button type="button" class="gk primary" data-share>Share this paper</button>
+  </div>
   <nav class="bottom-nav">
     <a href="#" class="bottom-btn all">↑ Back to Top</a>
   </nav>
@@ -2325,7 +2381,8 @@ people that the protocol was correct if, in their proof, they allowed any priest
     <div class="about-body">
       <p>Do you know why one of the most famous distributed computing algorithms of all time is called ‘Paxos’? It’s because the paper describing it (by Leslie Lamport) is written as an archaeological finding of an ancient parliamentary process on the Greek island of Paxos!</p>
       <p>The paper, while unique and entertaining, is hard to follow not only because of the dense subject matter but also because the allegory is hard to visualise. The first problem can’t be solved — distributed computing is hard and there’s no way around it. The second problem, though, is solvable and that’s what we’re trying to do with this page.</p>
-      <p>We illustrate the paper with images generated by combining the vivid description in the paper itself together with historical records of life in Hellenistic ancient Greece. The text is used verbatim and the copyrights remain with the author and the publication.</p>
+      <p>The illustrations come from <a href="https://kikkupico.github.io/DAAG/" target="_blank" rel="noopener">Distributed Algorithms of Ancient Greece</a> (DAAG), a series of illustrated books on landmark distributed-computing papers. They were generated by combining the paper’s own vivid descriptions with historical records of life in Hellenistic Greece. The text is used verbatim and the copyrights remain with the author and the publication.</p>
+      <p>Look for the <b>⚱ interactive</b> sections: you can run real Paxos ballots yourself, right in the page.</p>
       <div class="about-actions">
         <button type="button" class="gk primary" data-close-about>Start Reading</button>
       </div>
@@ -2353,7 +2410,31 @@ people that the protocol was correct if, in their proof, they allowed any priest
   closeBtns.forEach(b => b.addEventListener('click', close));
   backdrop.addEventListener('click', (e) => { if (e.target === backdrop) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && backdrop.classList.contains('open')) close(); });
-  open();
+  // Show the intro once per browser, and never over a deep link someone shared.
+  let seen = false;
+  try { seen = localStorage.getItem('paxos-about-seen') === '1'; localStorage.setItem('paxos-about-seen', '1'); } catch (e) {}
+  if (!seen && !location.hash) open();
+})();
+
+/* ================= Share ================= */
+(function(){
+  const url = 'https://kikkupico.github.io/paxos-illustrated/';
+  const title = 'The Part-Time Parliament — Paxos, Illustrated';
+  const text = 'Why is Paxos called Paxos? Lamport’s original paper about an ancient Greek parliament, illustrated, with ballots you can run yourself.';
+  function flash(btn, msg){
+    const orig = btn.dataset.label || (btn.dataset.label = btn.textContent);
+    btn.textContent = msg;
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => { btn.textContent = orig; }, 2200);
+  }
+  document.querySelectorAll('[data-share]').forEach(btn => btn.addEventListener('click', async () => {
+    if (navigator.share) {
+      try { await navigator.share({ title, text, url }); } catch (e) { /* cancelled */ }
+      return;
+    }
+    try { await navigator.clipboard.writeText(url); flash(btn, 'Link copied ✓'); }
+    catch (e) { window.prompt('Copy this link:', url); }
+  }));
 })();
 </script>
 
