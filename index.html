@@ -30,6 +30,13 @@ a{color:var(--aegean-d)}
 
 .panel-row figure.panel{flex:1 1 330px; margin-top:20px}
 
+.crop-harbour{aspect-ratio:896/1000; object-fit:cover; object-position:50% 100%}
+.fn-pic::after{content:""; display:block; clear:both}
+.fn-pic .pic{float:right; width:200px; max-width:40%; aspect-ratio:660/520; overflow:hidden; margin:4px 0 6px 14px;
+  border:3px solid var(--ink); background:#fff; box-shadow:4px 4px 0 var(--shadow); transform:rotate(1.2deg)}
+/* show the legislator and the statue: the 660x520 region at (300,120) of the 1200x895 picture */
+.fn-pic .pic img{display:block; width:181.82%; max-width:none; height:auto; margin:-18.18% 0 0 -45.45%}
+
 .cover .frame-cover{
   display:block; margin:0 auto; max-width:620px; width:92%;
   border:5px solid var(--ink); box-shadow:12px 13px 0 var(--shadow); background:#fff;
@@ -443,7 +450,7 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
 <header class="cover">
   <div class="kicker">Paxos · Illustrated Edition</div>
   <h1 class="vol-title">The Part-Time Parliament</h1>
-  <div class="frame-cover"><img src="images/cover.jpg" alt="Before the round Chamber of Paxos in the morning, two messengers in blue run across the terrace while five legislators walk behind them with scrolls in their hands."></div>
+  <div class="frame-cover"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-6b4cf5e227-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-6b4cf5e227-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-6b4cf5e227-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-6b4cf5e227-896.avif 896w" sizes="(max-width: 700px) 92vw, 620px" width="896" height="1200" alt="Before the round Chamber of Paxos in the morning, two messengers in blue run across the terrace while five legislators walk behind them with scrolls in their hands."></div>
   <p class="sub display">Leslie Lamport’s original 1998 paper, verbatim and illustrated — the ancient legislative
   system whose protocol became <strong>Paxos</strong>, the foundation of modern fault-tolerant
   distributed computing.</p>
@@ -510,8 +517,8 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
   </div>
 
   <h3 id="1-1-the-island-of-paxos" class="sect"><a href="#1-1-the-island-of-paxos" class="hlink">1.1 · The Island of Paxos</a></h3>
-  <figure class="panel">
-    <div class="frame"><img src="images/island.jpg" alt="On the terrace outside the Chamber of Paxos, a legislator shades her eyes looking out over the Aegean sea and island hills beside a statue on a pedestal." loading="lazy"></div>
+  <figure class="panel narrow">
+    <div class="frame"><img class="crop-harbour" src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-3ae07f2c25-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-3ae07f2c25-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-3ae07f2c25-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-3ae07f2c25-896.avif 896w" sizes="(max-width: 700px) 92vw, 560px" width="896" height="1200" alt="Looking down on the harbour of Paxos: ships drawn up on the slipways, a long jetty, a red-roofed warehouse and a donkey cart laden with goods on the coast road, while in the foreground a merchant with a tablet talks with a young trader carrying a bag." loading="lazy"></div>
     <figcaption>EARLY IN THIS MILLENNIUM, THE AEGEAN ISLAND OF PAXOS WAS A THRIVING MERCANTILE CENTER.</figcaption>
   </figure>
   <div class="prose">
@@ -523,7 +530,7 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
   whose name is sometimes corrupted to <i>Paxos</i>.</aside>
 
   <figure class="panel tilt-r">
-    <div class="frame"><img src="images/wanderers.jpg" alt="Inside the Chamber, legislators in white sit well apart on the benches round the wall, each writing on a scroll; a messenger in blue crosses the floor and a scholar walks out by the open door." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p01-scrolls-lc-4a856f164c-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p01-scrolls-lc-4a856f164c-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p01-scrolls-lc-4a856f164c-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p01-scrolls-lc-4a856f164c-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1376" height="768" alt="Inside the Chamber, legislators in white sit well apart on the benches round the wall, each writing on a scroll; a messenger in blue crosses the floor and a scholar walks out by the open door." loading="lazy"></div>
     <figcaption>NO ONE WAS WILLING TO DEVOTE HIS LIFE TO PARLIAMENT — LEGISLATORS WANDERED IN AND OUT OF THE CHAMBER CONTINUALLY.</figcaption>
   </figure>
 
@@ -533,7 +540,7 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
   </div>
   <div class="decree"><b>155:</b> The olive tax is 3 drachmas per ton</div>
   <figure class="panel narrow tilt-l">
-    <div class="frame"><img src="images/ledger.jpg" alt="Inside the Chamber, a legislator sits on a marble bench reading his scroll beside an inkwell, reed pen, and wax tablet." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/synod-lc-8976363fc3-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/synod-lc-8976363fc3-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/synod-lc-8976363fc3-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/synod-lc-8976363fc3-1200.avif 1200w" sizes="(max-width: 700px) 92vw, 560px" width="1200" height="896" alt="Inside the Chamber, a legislator sits on a marble bench reading his scroll beside an inkwell, reed pen, and wax tablet." loading="lazy"></div>
     <figcaption>LEDGERS WERE WRITTEN IN INDELIBLE INK — AN ENTRY, ONCE MADE, COULD NEVER BE CHANGED.</figcaption>
   </figure>
   <div class="prose">
@@ -549,7 +556,7 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
   <div class="prose"><p>and then left for a banquet, whereupon a different group of legislators entered the Chamber and, knowing nothing about what had just happened, passed the conflicting decree</p></div>
   <div class="decree bad"><b>37:</b> Freedom of artistic expression is guaranteed</div>
   <figure class="panel">
-    <div class="frame"><img src="images/conflict.jpg" alt="Two legislators sit on opposite benches inside the Chamber holding an open scroll and a tablet, confronting contradictory records." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/scrolls-lc-28d40b929f-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/scrolls-lc-28d40b929f-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/scrolls-lc-28d40b929f-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/scrolls-lc-28d40b929f-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1200" height="896" alt="Two legislators sit on opposite benches inside the Chamber holding an open scroll and a tablet, confronting contradictory records." loading="lazy"></div>
     <figcaption>DISASTER! TWO GROUPS, ONE DECREE NUMBER, TWO CONTRADICTORY LAWS. THE PROTOCOL MUST MAKE THIS IMPOSSIBLE.</figcaption>
   </figure>
   <div class="prose">
@@ -566,7 +573,7 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
 
   <h3 id="1-3-assumptions" class="sect"><a href="#1-3-assumptions" class="hlink">1.3 · Assumptions</a></h3>
   <figure class="panel mid tilt-r">
-    <div class="frame"><img src="images/hourglass.jpg" alt="A marble bench against the Chamber's stone wall: a legislator writes on an open scroll across her knees while another leans over, watching the sand run in a small sandglass on the bench." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p02-hourglass-lc-54252fc673-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p02-hourglass-lc-54252fc673-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p02-hourglass-lc-54252fc673-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p02-hourglass-lc-54252fc673-1200.avif 1200w" sizes="(max-width: 760px) 92vw, 700px" width="1376" height="767" alt="A marble bench against the Chamber's stone wall: a legislator writes on an open scroll across her knees while another leans over, watching the sand run in a small sandglass on the bench." loading="lazy"></div>
     <figcaption>STANDARD ISSUE, ONE PER LEGISLATOR: STURDY LEDGER, PEN, INDELIBLE INK, HOURGLASS TIMER… AND A VERY LOSABLE SLIP OF PAPER.</figcaption>
   </figure>
   <div class="prose">
@@ -574,12 +581,12 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
     <p>Legislators carried their ledgers at all times, and could always read the list of decrees and any note that had not been crossed out. The ledgers were made of the finest parchment and were used for only the most important notes. A legislator would write other notes on a slip of paper, which he might (or might not) lose if he left the Chamber.</p>
     <p>The acoustics of the Chamber were poor, making oratory impossible. Legislators could communicate only by messenger, and were provided with funds to hire as many messengers as they needed. A messenger could be counted on not to garble messages, but he might forget that he had already delivered a message, and deliver it again. Like the legislators they served, messengers devoted only part of their time to parliamentary duties. A messenger might leave the Chamber to conduct some business—perhaps taking a six-month voyage—before delivering a message. He might even leave forever, in which case the message would never be delivered.</p>
   </div>
-  <aside class="fn"><b>3.</b> In one tragic incident, legislator
+  <aside class="fn fn-pic"><span class="pic"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/terrace-lc-adc78dd289-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/terrace-lc-adc78dd289-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/terrace-lc-adc78dd289-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/terrace-lc-adc78dd289-1200.avif 1200w" sizes="370px" width="1200" height="895" alt="On the terrace just outside the Chamber, a legislator shades her eyes and gazes out to sea, standing right beside a gilded statue on a tall pedestal." loading="lazy"></span><b>3.</b> In one tragic incident, legislator
   <span class="paxon" data-real="Sam Toueg" data-note="Distributed-computing researcher; a good sport about the falling statue.">Τωυεγ</span>
   developed irreversible amnesia after being struck on the head by a falling statue just outside
   the Chamber.</aside>
   <figure class="panel narrow tilt-l">
-    <div class="frame"><img src="images/messenger.jpg" alt="Inside the Chamber, a messenger in blue hands a folded slip to a legislator seated on a bench; further along the wall another legislator writes, and two more messengers cross the sunburst floor." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p03-messengers-lc-2343d267be-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p03-messengers-lc-2343d267be-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p03-messengers-lc-2343d267be-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p03-messengers-lc-2343d267be-1200.avif 1200w" sizes="(max-width: 700px) 92vw, 560px" width="1376" height="768" alt="Inside the Chamber, a messenger in blue hands a folded slip to a legislator seated on a bench; further along the wall another legislator writes, and two more messengers cross the sunburst floor." loading="lazy"></div>
     <figcaption>THE MESSENGER: FAST, HONEST… AND LIABLE TO SAIL AWAY MID-ERRAND WITH YOUR SCROLL IN HIS BELT.</figcaption>
   </figure>
   <div class="prose">
@@ -598,7 +605,7 @@ nav.toc li{margin:3px 0; -webkit-column-break-inside:avoid; break-inside:avoid}
   </div>
 
   <figure class="panel">
-    <div class="frame"><img src="images/synod.jpg" alt="The round Chamber of Paxos in golden evening light: priests in white wander round the colonnade at their own pace, one shading his eyes, a marble bust on its pillar in the foreground." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p04-synod-lc-17da5344aa-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p04-synod-lc-17da5344aa-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p04-synod-lc-17da5344aa-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p04-synod-lc-17da5344aa-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1376" height="768" alt="The round Chamber of Paxos in golden evening light: priests in white wander round the colonnade at their own pace, one shading his eyes, a marble bust on its pillar in the foreground." loading="lazy"></div>
     <figcaption>EVERY 19 YEARS THE SYNOD CONVENED TO CHOOSE A SINGLE, SYMBOLIC DECREE. THEN THE PRIESTS TOOK UP WANDERING… AND ONE YEAR, NO DECREE WAS CHOSEN AT ALL.</figcaption>
   </figure>
 
@@ -848,7 +855,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
     some set of priests.</p>
   </div>
   <figure class="panel tilt-l">
-    <div class="frame"><img src="images/nextballot.jpg" alt="Before the round Chamber of Paxos, a priest instructs a messenger in blue to carry a NextBallot message." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-8c100a6834-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-8c100a6834-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-8c100a6834-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-8c100a6834-896.avif 896w" sizes="(max-width: 900px) 92vw, 840px" width="896" height="1200" alt="Before the round Chamber of Paxos, a priest instructs a messenger in blue to carry a NextBallot message." loading="lazy"></div>
     <figcaption>STEP 1: PRIEST <i>p</i> CHOOSES BALLOT NUMBER <i>b</i> AND HIS MESSENGERS FAN OUT WITH <i>NextBallot(b)</i> SCROLLS.</figcaption>
   </figure>
   <div class="prose">
@@ -858,7 +865,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
     numbered less than <var>b</var>.</p>
   </div>
   <figure class="panel narrow tilt-r">
-    <div class="frame"><img src="images/lastvote.jpg" alt="Inside the Chamber, a messenger in blue crosses the sunburst floor with a folded reply while a seated priest writes in his ledger by the wall." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/messengers-lc-9c9b2b25a6-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/messengers-lc-9c9b2b25a6-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/messengers-lc-9c9b2b25a6-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/messengers-lc-9c9b2b25a6-1200.avif 1200w" sizes="(max-width: 700px) 92vw, 560px" width="1200" height="896" alt="Inside the Chamber, a messenger in blue crosses the sunburst floor with a folded reply while a seated priest writes in his ledger by the wall." loading="lazy"></div>
     <figcaption>STEP 2: EACH PRIEST CHECKS THE BACK OF HIS LEDGER AND REPLIES <i>LastVote(b, v)</i> — A SOLEMN PROMISE TO CAST NO NEW VOTE BELOW <i>b</i>.</figcaption>
   </figure>
   <div class="prose">
@@ -879,7 +886,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
     ledger and sends a <em>BeginBallot</em>(<var>b</var>, <var>d</var>) message to every priest in <var>Q</var>.</p>
   </div>
   <figure class="panel">
-    <div class="frame"><img src="images/voting.jpg" alt="Inside the Chamber, a messenger in blue strides across the sunburst floor carrying ballot messages between seated priests." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-e85ca6153d-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-e85ca6153d-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-e85ca6153d-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-e85ca6153d-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1376" height="768" alt="Inside the Chamber, a messenger in blue strides across the sunburst floor carrying ballot messages between seated priests." loading="lazy"></div>
     <figcaption>STEPS 3–5: <i>BeginBallot</i> GOES OUT, THE QUORUM VOTES, AND <i>Voted</i> SCROLLS RACE BACK TO BE TALLIED.</figcaption>
   </figure>
   <div class="prose">
@@ -917,7 +924,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
     <p>(6) Upon receiving a <em>Success</em>(<var>d</var>) message, a priest enters decree <var>d</var> in his ledger.</p>
   </div>
   <figure class="panel tilt-l">
-    <div class="frame"><img src="images/success.jpg" alt="Inside the Chamber, priests sit together along the marble bench confirming the passed decree." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-1ad4006534-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-1ad4006534-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-1ad4006534-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/chamber-lc-1ad4006534-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1376" height="768" alt="Inside the Chamber, priests sit together along the marble bench confirming the passed decree." loading="lazy"></div>
     <figcaption>STEP 6: <i>Success(d)</i> TO ALL — EVERY PRIEST WRITES THE DECREE IN HIS LEDGER. THE SYNOD HAS CHOSEN!</figcaption>
   </figure>
   <div class="prose">
@@ -1137,7 +1144,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
   <span class="paxon" data-real="“jiffy”" data-note="δζ∂ιφ˘ι — the Paxon unit of time. Say it fast.">δζ∂ιφ˘ι</span>,
   the Paxon unit of time. This value is within the range determined from studies of hourglass shards. The reaction time of priests was so long because they had to respond to every message within 7 minutes (14 <span class="paxon" data-real="jiffies" data-note="δζ∂ιφ˘ι, plural.">δζ∂ιφ˘ι</span>), even if a number of messages arrived simultaneously.</aside>
   <figure class="panel narrow tilt-r">
-    <div class="frame"><img src="images/doors.jpg" alt="At the tall bronze doors of the round Chamber, two legislators confer with a tablet before the session." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-04c3660094-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-04c3660094-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-04c3660094-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/cover-lc-04c3660094-896.avif 896w" sizes="(max-width: 700px) 92vw, 560px" width="896" height="1200" alt="At the tall bronze doors of the round Chamber, two legislators confer with a tablet before the session." loading="lazy"></div>
     <figcaption>BAR THE DOORS WITH A MAJORITY INSIDE, AND THE HOURGLASS PROMISES A DECREE WITHIN 99 MINUTES.</figcaption>
   </figure>
   <div class="prose">
@@ -1274,7 +1281,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
 
   <h4 id="3-3-1-picking-a-president" class="subsect"><a href="#3-3-1-picking-a-president" class="hlink">3.3.1 · Picking a President</a></h4>
   <figure class="panel mid tilt-l">
-    <div class="frame"><img src="images/oki.jpg" alt="Inside the Chamber, a scholar on a bench copies decrees from one scroll onto another while two legislators and a messenger stand before him between two columns." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p05-oki-lc-18cd81fbd2-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p05-oki-lc-18cd81fbd2-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p05-oki-lc-18cd81fbd2-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p05-oki-lc-18cd81fbd2-1200.avif 1200w" sizes="(max-width: 760px) 92vw, 700px" width="1376" height="768" alt="Inside the Chamber, a scholar on a bench copies decrees from one scroll onto another while two legislators and a messenger stand before him between two columns." loading="lazy"></div>
     <figcaption>LEGISLATOR Ωκι RETURNS FROM SIX MONTHS ABROAD… AND IS INSTANTLY MADE PRESIDENT, ALPHABETICALLY. PARLIAMENT HALTS WHILE HE COPIES SIX MONTHS OF DECREES.</figcaption>
   </figure>
   <div class="prose">
@@ -1291,7 +1298,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
 
   <h4 id="3-3-3-bureaucrats" class="subsect"><a href="#3-3-3-bureaucrats" class="hlink">3.3.3 · Bureaucrats</a></h4>
   <figure class="panel tilt-r">
-    <div class="frame"><img src="images/cheese.jpg" alt="On the quay by the market, among amphorae and baskets, two inspectors give opposite verdicts on wheels of pale cheese, one raising his hand in approval, one pointing and frowning, while merchants and a goatherd look on." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p06-cheese-lc-902753382a-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p06-cheese-lc-902753382a-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p06-cheese-lc-902753382a-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p06-cheese-lc-902753382a-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1376" height="768" alt="On the quay by the market, among amphorae and baskets, two inspectors give opposite verdicts on wheels of pale cheese, one raising his hand in approval, one pointing and frowning, while merchants and a goatherd look on." loading="lazy"></div>
     <figcaption>TWO CHEESE INSPECTORS AT ONCE! Δ˘ικστρα SAYS “UNFIT,” Γωυδα SAYS “FIT,” AND THE CHEESE MARKET DESCENDS INTO CHAOS.</figcaption>
   </figure>
   <div class="prose">
@@ -1335,7 +1342,7 @@ people that the protocol was correct if, in their proof, they allowed any priest
 
   <h4 id="3-3-4-learning-the-law" class="subsect"><a href="#3-3-4-learning-the-law" class="hlink">3.3.4 · Learning the Law</a></h4>
   <figure class="panel tilt-l">
-    <div class="frame"><img src="images/goats.jpg" alt="On a country road among scrub and cypresses, a merchant talks to a legislator who looks down at his open scroll, while a goatherd waits beside them with three shaggy black goats." loading="lazy"></div>
+    <div class="frame"><img src="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p07-goats-lc-7f99e5b8e0-800.avif" srcset="https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p07-goats-lc-7f99e5b8e0-400.avif 400w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p07-goats-lc-7f99e5b8e0-800.avif 800w, https://pub-c335d307e76c41618eb522e0049e35e2.r2.dev/p07-goats-lc-7f99e5b8e0-1200.avif 1200w" sizes="(max-width: 900px) 92vw, 840px" width="1376" height="768" alt="On a country road among scrub and cypresses, a merchant talks to a legislator who looks down at his open scroll, while a goatherd waits beside them with three shaggy black goats." loading="lazy"></div>
     <figcaption>THE LAW SAYS BLACK GOATS MAY BE SOLD — BUT LEGISLATOR Στωκμ˘ιρ’S LEDGER STOPS AT DECREE 76, AND THE DEAL COLLAPSES.</figcaption>
   </figure>
   <div class="prose">
